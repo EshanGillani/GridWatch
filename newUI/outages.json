@@ -1,21 +1,51 @@
 {
-  "pulled_at_utc": "2026-12-21T07:05:26.012480+00:00",
+  "pulled_at_utc": "2026-12-21T16:48:54.418268+00:00",
   "summary": {
-    "report_date": "2026-12-21T07:01:48.983489566Z",
-    "customers_out": 2011,
-    "total_customers": 2831642,
-    "pct_out": 0.08,
-    "total_outages": 31
+    "report_date": "2026-12-21T16:45:41.914483201Z",
+    "customers_out": 643,
+    "total_customers": 2832823,
+    "pct_out": 0.03,
+    "total_outages": 79
   },
   "outages": [
     {
-      "lat": 35.88791,
-      "lng": -77.16452,
+      "lat": 38.07287,
+      "lng": -78.05689,
+      "customers": 102,
+      "cause": "Pending Investigation",
+      "crew_status": "Working",
+      "etr": "Today at 4:00 PM - 7:00 PM",
+      "incident_id": "40084411",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 36.66337,
+      "lng": -78.8952,
+      "customers": 5,
+      "cause": "Equipment Upgrade",
+      "crew_status": "Working",
+      "etr": "Today at 2:00 PM - 5:00 PM",
+      "incident_id": "40084304",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 36.20918,
+      "lng": -75.88452,
       "customers": 1,
       "cause": "Pending Investigation",
-      "crew_status": "Reassigning",
-      "etr": "Pending Investigation",
-      "incident_id": "40068562",
+      "crew_status": "Working",
+      "etr": "Today at 1:00 PM - 4:00 PM",
+      "incident_id": "40084305",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 37.35158,
+      "lng": -78.98241,
+      "customers": 1,
+      "cause": "Equipment Upgrade",
+      "crew_status": "Working",
+      "etr": "Today at 11:00 AM - 2:00 PM",
+      "incident_id": "40083990",
       "provider": "Dominion Energy"
     },
     {
@@ -29,33 +59,63 @@
       "provider": "Dominion Energy"
     },
     {
-      "lat": 37.49839,
-      "lng": -76.48261,
-      "customers": 1,
-      "cause": "Power Line Damaged",
-      "crew_status": "Working",
-      "etr": "Pending Investigation",
-      "incident_id": "40083892",
-      "provider": "Dominion Energy"
-    },
-    {
-      "lat": 38.65574,
-      "lng": -77.27402,
+      "lat": 36.75148,
+      "lng": -76.54583,
       "customers": 1,
       "cause": "Pending Investigation",
-      "crew_status": "Reassigning",
-      "etr": "Pending Investigation",
-      "incident_id": "40082090",
+      "crew_status": "Dispatched",
+      "etr": "Today at 1:00 PM - 4:00 PM",
+      "incident_id": "40084438",
       "provider": "Dominion Energy"
     },
     {
-      "lat": 38.2939,
-      "lng": -77.4967,
+      "lat": 37.50252,
+      "lng": -76.2998,
       "customers": 1,
-      "cause": "Power Line Damaged",
+      "cause": "Pending Investigation",
       "crew_status": "Working",
-      "etr": "Pending Investigation",
-      "incident_id": "40083876",
+      "etr": "Today at 11:00 AM - 2:00 PM",
+      "incident_id": "40084132",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 37.34039,
+      "lng": -76.66127,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Awaiting Assignment",
+      "etr": "Today at 5:00 PM - 8:00 PM",
+      "incident_id": "40084311",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 37.32988,
+      "lng": -76.98188,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Dispatched",
+      "etr": "Today at 2:00 PM - 5:00 PM",
+      "incident_id": "40084414",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 36.67312,
+      "lng": -78.61697,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Assessing Damage",
+      "etr": "Today at 12:00 PM - 3:00 PM",
+      "incident_id": "40084225",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 37.74493,
+      "lng": -78.28853,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Awaiting Assignment",
+      "etr": "Today at 3:00 PM - 6:00 PM",
+      "incident_id": "40084480",
       "provider": "Dominion Energy"
     }
   ]
