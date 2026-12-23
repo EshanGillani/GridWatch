@@ -1,61 +1,91 @@
 {
-  "pulled_at_utc": "2026-12-23T17:27:32.146836+00:00",
+  "pulled_at_utc": "2026-12-23T22:05:31.202160+00:00",
   "summary": {
-    "report_date": "2026-12-23T17:15:43.603195398Z",
-    "customers_out": 416,
+    "report_date": "2026-12-23T22:00:40.471381942Z",
+    "customers_out": 442,
     "total_customers": 2832823,
     "pct_out": 0.02,
-    "total_outages": 41
+    "total_outages": 39
   },
   "outages": [
     {
-      "lat": 37.20962,
-      "lng": -77.06848,
-      "customers": 17,
+      "lat": 37.51805,
+      "lng": -79.60889,
+      "customers": 3,
       "cause": "Pending Investigation",
-      "crew_status": "Reassigning",
-      "etr": "Today at 11:00 AM - 2:00 PM",
-      "incident_id": "40086204",
+      "crew_status": "Awaiting Assignment",
+      "etr": "Today at 4:00 PM - 9:00 PM",
+      "incident_id": "40086715",
       "provider": "Dominion Energy"
     },
     {
-      "lat": 38.76929,
-      "lng": -77.72484,
-      "customers": 8,
+      "lat": 39.11563,
+      "lng": -77.69747,
+      "customers": 1,
       "cause": "Pending Investigation",
       "crew_status": "Dispatched",
-      "etr": "Today at 12:00 PM - 3:00 PM",
-      "incident_id": "40086278",
+      "etr": "Today at 6:00 PM - 9:00 PM",
+      "incident_id": "40086705",
       "provider": "Dominion Energy"
     },
     {
-      "lat": 36.74778,
-      "lng": -78.90092,
+      "lat": 38.41948,
+      "lng": -79.02817,
       "customers": 1,
       "cause": "Pending Investigation",
       "crew_status": "Dispatched",
       "etr": "Today at 3:00 PM - 6:00 PM",
-      "incident_id": "40086360",
+      "incident_id": "40086526",
       "provider": "Dominion Energy"
     },
     {
-      "lat": 36.78318,
-      "lng": -76.00447,
-      "customers": 1,
-      "cause": "Pending Investigation",
-      "crew_status": "Dispatched",
-      "etr": "Today at 11:00 AM - 2:00 PM",
-      "incident_id": "40086235",
-      "provider": "Dominion Energy"
-    },
-    {
-      "lat": 37.55978,
-      "lng": -76.80376,
+      "lat": 36.44,
+      "lng": -77.16048,
       "customers": 1,
       "cause": "Pending Investigation",
       "crew_status": "Working",
       "etr": "Pending Investigation",
-      "incident_id": "40086203",
+      "incident_id": "40086583",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 36.46591,
+      "lng": -77.64888,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Dispatched",
+      "etr": "Today at 7:00 PM - 10:00 PM",
+      "incident_id": "40086735",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 36.68728,
+      "lng": -77.03502,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Awaiting Assignment",
+      "etr": "Today at 7:00 PM - 10:00 PM",
+      "incident_id": "40086726",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 37.40743,
+      "lng": -76.89628,
+      "customers": 1,
+      "cause": "Pending Investigation",
+      "crew_status": "Dispatched",
+      "etr": "Today at 6:00 PM - 9:00 PM",
+      "incident_id": "40086668",
+      "provider": "Dominion Energy"
+    },
+    {
+      "lat": 37.65364,
+      "lng": -77.54451,
+      "customers": 1,
+      "cause": "Power Line Damaged",
+      "crew_status": "Awaiting Assignment",
+      "etr": "Reassessing Condition",
+      "incident_id": "40086099",
       "provider": "Dominion Energy"
     }
   ]
